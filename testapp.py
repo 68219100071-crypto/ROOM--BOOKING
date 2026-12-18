@@ -91,7 +91,7 @@ if st.button("ยืนยันการสั่งจอง"):
     st.subheader("สรุปคำสั่งจอง")
 
     st.write("ชื่อผู้จอง:",name)
-    st.write("รูปแบบที่พัก",view)
+    st.write("รูปแบบที่พัก:",view)
     st.write("ประเภทห้องพัก:",ticket)
     st.write("จำนวน:",quantity,"คืน")
     st.write("ราคาต่อคืน:",price,"บาท")
